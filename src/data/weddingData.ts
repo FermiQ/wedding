@@ -204,11 +204,10 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   Swagatam: 'स्वागतम्',
   Welcome: 'सुस्वागतम्',
   'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
-  'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson':
-    'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
+  'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson': 'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)': '(सुपुत्र श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण)',
   '(D/o Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa)': '(सुपुत्री श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा)',
-  'request the pleasure of your company at their wedding':
+   'request the pleasure of your company at their wedding':
     'अपने विवाह समारोह में आपकी उपस्थिति की कामना करते हैं',
   'Our Story': 'हमारी कहानी',
   'Written in the stars, told in four chapters': 'सितारों में लिखी, चार अध्यायों में कही',
