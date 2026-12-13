@@ -48,7 +48,7 @@ export function StorySection({ lang }: StorySectionProps) {
           <h2 id="storyTitle" className="h-lg-royal text-[#F7EBD0] m-0">
             {translate('Our Story', lang)}
           </h2>
-          <p className="mt-2 font-serif-royal italic text-[1.22rem] text-[#F1E3C6]/75">
+          <p className="mt-2 font-serif-royal italic text-[23.52px] text-[#F1E3C6]/75">
             {translate('Written in the stars, told in four chapters', lang)}
           </p>
         </div>

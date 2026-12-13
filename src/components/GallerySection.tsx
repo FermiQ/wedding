@@ -78,7 +78,7 @@ export function GallerySection({
             <h2 id="galTitle" className="h-lg-royal text-[var(--ink)] m-0">
               {translate('The Gallery', lang)}
             </h2>
-            <p className="mt-2 font-serif-royal italic text-[1.22rem] text-[var(--muted)]">
+            <p className="mt-2 font-serif-royal italic text-[25.52px] text-[var(--muted)]">
               {translate('Moments, moods & muses', lang)}
             </p>
           </div>

@@ -82,8 +82,8 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
         </div>
 
         <div className="font-deva-royal text-[1rem] md:text-[1.15rem] text-[var(--burg-l)] tracking-[0.06em] leading-relaxed">
-          <div>॥ श्री गणेशाय नमः ॥</div>
-          <div>॥ श्री जम्भेश्वराय नमः ॥</div>
+          <div className="text-[32.4px]">॥ श्री गणेशाय नमः ॥</div>
+          <div className="text-[29.4px]">॥ श्री जम्भेश्वराय नमः ॥</div>
         </div>
 
         <h1
@@ -102,11 +102,11 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
           <span>{translate(WEDDING_CONFIG.bride, lang)}</span>
         </h1>
 
-        <p className="mt-1.5 font-serif-royal italic text-[clamp(1.15rem,2.1vw,1.5rem)] text-[#3B2A1E] max-w-xl">
+        <p className="mt-1.5 font-serif-royal italic text-[25.4px] text-[#3B2A1E] max-w-xl">
           {translate('request the honour of your gracious presence', lang)}
         </p>
 
-        <div className="mt-2 font-caps-royal text-[0.74rem] font-medium tracking-[0.28em] text-[#7D571D]">
+        <div className="mt-2 font-caps-royal text-[17.84px] font-medium tracking-[0.28em] text-[#7D571D]">
           {translate('Monday, 28th December, 2026', lang)}
         </div>
       </div>

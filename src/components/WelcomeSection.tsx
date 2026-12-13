@@ -78,7 +78,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
 
       {/* Foreground Content */}
       <div className="relative z-10 w-[min(1140px,90vw)] mx-auto">
-        <div className="eyebrow-royal">{translate('Swagatam', lang)}</div>
+        <div className="eyebrow-royal text-[21.52px]!">{translate('Swagatam', lang)}</div>
         <h2 id="welcomeTitle" className="sr-only">
           {translate('Welcome', lang)}
         </h2>
@@ -101,7 +101,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
         </div>
 
         {/* Divine Blessings Lead Copy */}
-        <p className="font-serif-royal text-[clamp(1.2rem,2.1vw,1.58rem)] font-normal leading-[1.6] text-[#4A3828] max-w-[780px] mx-auto">
+        <p className="font-serif-royal text-[24.2px] font-normal leading-[1.6] text-[#4A3828] max-w-[780px] mx-auto">
           {lang === 'hi' ? (
             <>
               <em>भगवान श्री गणेश</em> के दिव्य आशीर्वाद और <em>शिव-शक्ति</em> की अनंत कृपा से,
@@ -134,7 +134,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
             {translate(WEDDING_CONFIG.hostName, lang)}
           </div>
 
-          <p className="mt-3 mb-4 mx-auto max-w-[620px] font-serif-royal italic text-[1.12rem] text-[var(--muted)] leading-relaxed">
+          <p className="mt-3 mb-4 mx-auto max-w-[620px] font-serif-royal italic text-[23.92px] text-[var(--muted)] leading-relaxed">
             {translate(
               'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Grandson',
               lang
@@ -148,7 +148,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           >
             {translate(WEDDING_CONFIG.groomFullName, lang)}
           </div>
-          <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
+          <div className="mt-1 font-serif-royal italic text-[21.68px] text-[var(--muted)]">
             {translate(WEDDING_CONFIG.groomParents, lang)}
           </div>
 
@@ -163,11 +163,11 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           >
             {translate(WEDDING_CONFIG.brideFullName, lang)}
           </div>
-          <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
+          <div className="mt-1 font-serif-royal italic text-[21.68px] text-[var(--muted)]">
             {translate(WEDDING_CONFIG.brideParents, lang)}
           </div>
 
-          <p className="mt-5 mb-0 font-serif-royal italic text-[clamp(1.12rem,1.9vw,1.32rem)] text-[var(--muted)]">
+          <p className="mt-5 mb-0 font-serif-royal italic text-[26.92px] text-[var(--muted)]">
             {translate('request the pleasure of your company at their wedding', lang)}
           </p>
         </div>

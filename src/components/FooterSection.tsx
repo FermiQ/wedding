@@ -43,7 +43,7 @@ export function FooterSection({ lang }: FooterSectionProps) {
 
       {/* Main Gratitude Content */}
       <div className="relative z-10 w-[min(1140px,90vw)] mx-auto">
-        <div className="eyebrow-royal text-[var(--gold-l)]">
+        <div className="eyebrow-royal text-[18.72px]! text-[var(--gold-l)]">
           {translate('With gratitude', lang)}
         </div>
 
@@ -86,9 +86,9 @@ export function FooterSection({ lang }: FooterSectionProps) {
           {translate(WEDDING_CONFIG.groom, lang)} &amp; {translate(WEDDING_CONFIG.bride, lang)}
         </div>
 
-        <div className="mt-6 font-caps-royal text-[clamp(0.8rem,1.5vw,0.98rem)] tracking-[0.32em] text-[#F1E3C6] uppercase leading-loose">
+        <div className="mt-6 font-caps-royal text-[24.1125px] tracking-[0.32em] text-[#F1E3C6] uppercase leading-loose">
           <span
-            className={`block normal-case tracking-normal text-[clamp(2rem,5vw,3rem)] foil-text leading-snug ${
+            className={`block normal-case tracking-normal text-[clamp(2rem,5vw,3rem)] foil-text leading-[61.099px] ${
               lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
             }`}
           >
@@ -130,7 +130,7 @@ export function FooterSection({ lang }: FooterSectionProps) {
       </div>
 
       {/* Coordination Contact Numbers */}
-      <p className="relative z-10 mt-3 mb-2 px-4 font-serif-royal text-[clamp(1.05rem,1.7vw,1.22rem)] text-[#F1E3C6]">
+      <p className="relative z-10 mt-3 mb-2 px-4 font-serif-royal text-[22.8px] text-[#F1E3C6]">
         {translate('For coordination · Mobile No.:', lang)}{' '}
         <a
           href={sanitizeExternalUrl(WEDDING_CONFIG.coordinationPhones[0].href, ['tel:'])}

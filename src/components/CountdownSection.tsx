@@ -133,7 +133,7 @@ export function CountdownSection({ lang }: CountdownSectionProps) {
         <h2 id="cdTitle" className="h-lg-royal text-[#3A2414] m-0">
           {translate('Counting the moments', lang)}
         </h2>
-        <p className="mt-2 font-serif-royal italic text-[1.22rem] text-[#5A3E1E]">
+        <p className="mt-2 font-serif-royal italic text-[25.52px] text-[#5A3E1E]">
           {translate('until the wedding · Monday, 28th December 2026 · 7 PM', lang)}
         </p>
 
@@ -214,7 +214,7 @@ export function CountdownSection({ lang }: CountdownSectionProps) {
           })}
         </div>
 
-        <p className="mt-9 font-serif-royal italic text-[1.22rem] text-[#5A3E1E]">
+        <p className="mt-9 font-serif-royal italic text-[22.52px] text-[#5A3E1E]">
           {translate(
             parts.isComplete
               ? 'The celebrations have begun — thank you for being part of our story.'

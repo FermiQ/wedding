@@ -76,7 +76,7 @@ export function CelebrationsSection({ lang, onOpenVenue }: CelebrationsSectionPr
           <h2 id="evTitle" className="h-lg-royal text-[var(--ink)] m-0">
             {translate('The Celebrations', lang)}
           </h2>
-          <p className="mt-2 font-serif-royal italic text-[1.22rem] text-[var(--muted)]">
+          <p className="mt-2 font-serif-royal italic text-[24.52px] text-[var(--muted)]">
             {translate('Tap the card to explore the venue', lang)}
           </p>
         </div>
