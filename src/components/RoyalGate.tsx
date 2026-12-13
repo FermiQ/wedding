@@ -107,7 +107,7 @@ export function RoyalGate({ isOpen, onEnter, lang }: RoyalGateProps) {
             lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
           }`}
         >
-          {translate('Seema & Bhupesh', lang)}
+          {translate('Riya & Pankaj', lang)}
         </div>
 
         <div

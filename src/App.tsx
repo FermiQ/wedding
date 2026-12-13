@@ -45,7 +45,7 @@ export default function App() {
   // Sync document language and title
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = translate('Seema & Bhupesh · Shubh Vivah · December 2026', lang);
+    document.title = translate('Riya & Pankaj · Shubh Vivah · December 2026', lang);
     try {
       window.localStorage.setItem(LANG_STORAGE_KEY, lang);
     } catch {

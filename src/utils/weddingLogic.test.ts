@@ -8,7 +8,7 @@ import {
 } from './weddingLogic';
 
 test('getCountdownParts computes padded time units and progress ratios', () => {
-  const target = '2026-12-28T19:00:00+05:30';
+  const target = '2026-12-12T19:00:00+05:30';
   const targetMs = new Date(target).getTime();
   // 2 days, 6 hours, 30 minutes, 15 seconds before target
   const now = targetMs - ((2 * 86400 + 6 * 3600 + 30 * 60 + 15) * 1000);
@@ -25,8 +25,8 @@ test('getCountdownParts computes padded time units and progress ratios', () => {
 });
 
 test('getCountdownParts clamps past dates to zero and sets isComplete', () => {
-  const target = '2026-12-28T19:00:00+05:30';
-  const after = new Date('2026-12-29T00:00:00+05:30').getTime();
+  const target = '2026-12-12T19:00:00+05:30';
+  const after = new Date('2026-12-13T00:00:00+05:30').getTime();
   const parts = getCountdownParts(target, after);
 
   assert.equal(parts.days, '00');
@@ -54,6 +54,5 @@ test('translate returns English verbatim and Hindi localized string when availab
   assert.equal(translate('Dhanyavaad', 'en'), 'Dhanyavaad');
   assert.equal(translate('Dhanyavaad', 'hi'), 'धन्यवाद');
   assert.equal(translate('Our Story', 'hi'), 'हमारी कहानी');
-  assert.equal(translate('Seema & Bhupesh', 'hi'), 'सीमा & भूपेश');
-  assert.equal(translate('Monday, 28th December, 2026', 'hi'), 'सोमवार, 28 दिसंबर, 2026');
+  assert.equal(translate('Riya & Pankaj', 'hi'), 'रिया & पंकज');
 });

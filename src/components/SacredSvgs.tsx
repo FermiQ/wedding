@@ -268,7 +268,7 @@ export function RoyalMonogram({
       className={className}
       role={decorative ? undefined : 'img'}
       aria-hidden={decorative ? 'true' : undefined}
-      aria-label={decorative ? undefined : 'Seema and Bhupesh monogram'}
+      aria-label={decorative ? undefined : 'Riya and Pankaj monogram'}
     >
       {/* Ornate wreath ring */}
       <circle cx="90" cy="90" r="78" fill="none" stroke="url(#goldGrad)" strokeWidth="2" />
@@ -303,7 +303,7 @@ export function RoyalMonogram({
         strokeLinecap="round"
       />
       <circle cx="90" cy="156" r="2.8" fill="#B8893B" />
-      {/* Intertwined S & B */}
+      {/* Intertwined R & P */}
       <text
         x="62"
         y="108"
@@ -315,7 +315,7 @@ export function RoyalMonogram({
           fontWeight: 500,
         }}
       >
-        S
+        R
       </text>
       <text
         x="91"
@@ -340,7 +340,7 @@ export function RoyalMonogram({
           fontWeight: 500,
         }}
       >
-        B
+        P
       </text>
     </svg>
   );

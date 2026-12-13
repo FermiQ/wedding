@@ -136,7 +136,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
 
           <p className="mt-3 mb-4 mx-auto max-w-[620px] font-serif-royal italic text-[1.12rem] text-[var(--muted)] leading-relaxed">
             {translate(
-              'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of',
+              'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Niece',
               lang
             )}
           </p>
@@ -148,11 +148,9 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           >
             {translate(WEDDING_CONFIG.brideFullName, lang)}
           </div>
-          {WEDDING_CONFIG.brideParents && (
-            <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
-              {translate(WEDDING_CONFIG.brideParents, lang)}
-            </div>
-          )}
+          <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
+            {translate(WEDDING_CONFIG.brideParents, lang)}
+          </div>
 
           <div className="divider-royal my-3.5 text-lg" aria-hidden="true">
             ✦
@@ -165,11 +163,9 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           >
             {translate(WEDDING_CONFIG.groomFullName, lang)}
           </div>
-          {WEDDING_CONFIG.groomParents && (
-            <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
-              {translate(WEDDING_CONFIG.groomParents, lang)}
-            </div>
-          )}
+          <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
+            {translate(WEDDING_CONFIG.groomParents, lang)}
+          </div>
 
           <p className="mt-5 mb-0 font-serif-royal italic text-[clamp(1.12rem,1.9vw,1.32rem)] text-[var(--muted)]">
             {translate('request the pleasure of your company at their wedding', lang)}
@@ -181,7 +177,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           <div className="absolute inset-0 mughal-arch overflow-hidden bg-[var(--champ)]">
             <img
               src={IMAGES.coupleGarden}
-              alt="Seema and Bhupesh laughing together in a garden"
+              alt="Pankaj and Riya laughing together in a garden"
               loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-[50%_20%]"

@@ -12,7 +12,7 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
   return (
     <section
       id="home"
-      aria-label="Seema and Bhupesh are getting married"
+      aria-label="Pankaj and Riya are getting married"
       className="relative h-[100svh] min-h-[640px] w-full grid place-items-center text-center overflow-hidden isolate bg-[#FBF7EE]"
     >
       {/* Full-bleed Painted Temple Garden Background */}
