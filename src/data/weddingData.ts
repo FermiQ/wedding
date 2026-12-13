@@ -57,7 +57,7 @@ export const WEDDING_CONFIG = {
   groomFullName: 'Bhupesh Nain',
   brideParents: '(D/o Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa)',
   groomParents: '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)',
-  hostName: 'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia',
+  hostName: 'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)',
   familyRegards: 'The Kirtani Nain Family',
   weddingISO: '2026-12-28T19:00:00+05:30',
   coordinationPhones: [
