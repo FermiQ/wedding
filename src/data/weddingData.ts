@@ -129,7 +129,7 @@ export const CELEBRATION_EVENT: VenueEvent = {
   schedule: [{ label: 'Dinner', time: '07:00 PM onwards' }],
   venueName: 'Harsukh Ba Ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, INDIA',
   venueLandmark: 'Junki Ki Dhani',
-  address: 'Junki Ki Dhani, Rawar, Jodhpur, INDIA — Harsukh Ba Ki Gwadi.',
+  address: 'Harsukh Ba Ki Gwadi — Junki Ki Dhani, Rawar, Jodhpur, INDIA.',
   directions:
     'From Bus Stand/Railway Station - by road from Jodhpur, take Jaipur Road (NH25) through Paota, Banar, Dangiyawas towards Bilara; From Airport - by road from Jhalamand Circle, Shatabdi Circle take Jodhpur Ring Road through Jaleli, Dangiyawas towards Bilara; the venue is near the Kaparda.',
   about:
