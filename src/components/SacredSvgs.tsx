@@ -268,7 +268,7 @@ export function RoyalMonogram({
       className={className}
       role={decorative ? undefined : 'img'}
       aria-hidden={decorative ? 'true' : undefined}
-      aria-label={decorative ? undefined : 'Riya and Pankaj monogram'}
+      aria-label={decorative ? undefined : 'Bhupesh and Seema monogram'}
     >
       {/* Ornate wreath ring */}
       <circle cx="90" cy="90" r="78" fill="none" stroke="url(#goldGrad)" strokeWidth="2" />

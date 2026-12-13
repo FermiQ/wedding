@@ -54,5 +54,5 @@ test('translate returns English verbatim and Hindi localized string when availab
   assert.equal(translate('Dhanyavaad', 'en'), 'Dhanyavaad');
   assert.equal(translate('Dhanyavaad', 'hi'), 'धन्यवाद');
   assert.equal(translate('Our Story', 'hi'), 'हमारी कहानी');
-  assert.equal(translate('Riya & Pankaj', 'hi'), 'रिया & पंकज');
+  assert.equal(translate('Bhupesh & Seema', 'hi'), 'भूपेश & सीमा');
 });

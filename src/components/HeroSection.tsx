@@ -12,7 +12,7 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
   return (
     <section
       id="home"
-      aria-label="Pankaj and Riya are getting married"
+      aria-label="Bhupesh and Seema are getting married"
       className="relative h-[100svh] min-h-[640px] w-full grid place-items-center text-center overflow-hidden isolate bg-[#FBF7EE]"
     >
       {/* Full-bleed Painted Temple Garden Background */}
@@ -81,8 +81,8 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
         </div>
 
         <div className="font-deva-royal text-[1rem] md:text-[1.15rem] text-[var(--burg-l)] tracking-[0.06em] leading-relaxed">
-          <div>॥ जय बाबा मोहन राम ॥</div>
           <div>॥ श्री गणेशाय नमः ॥</div>
+          <div>॥ श्री जम्भेश्वराय नमः ॥</div>
         </div>
 
         <h1

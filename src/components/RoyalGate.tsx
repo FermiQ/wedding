@@ -65,9 +65,9 @@ export function RoyalGate({ isOpen, onEnter, lang }: RoyalGateProps) {
         </div>
 
         <div className="font-deva-royal text-[1.08rem] text-[var(--gold-l)] tracking-[0.05em] leading-relaxed">
-          ॥ जय बाबा मोहन राम ॥
-          <br />
           ॥ श्री गणेशाय नमः ॥
+          <br />
+          ॥ श्री जम्भेश्वराय नमः ॥
         </div>
 
         <button
@@ -107,7 +107,7 @@ export function RoyalGate({ isOpen, onEnter, lang }: RoyalGateProps) {
             lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
           }`}
         >
-          {translate('Riya & Pankaj', lang)}
+          {translate('Bhupesh & Seema', lang)}
         </div>
 
         <div

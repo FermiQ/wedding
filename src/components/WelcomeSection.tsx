@@ -177,7 +177,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
           <div className="absolute inset-0 mughal-arch overflow-hidden bg-[var(--champ)]">
             <img
               src={IMAGES.coupleGarden}
-              alt="Pankaj and Riya laughing together in a garden"
+              alt="Bhupesh and Seema laughing together in a garden"
               loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-[50%_20%]"

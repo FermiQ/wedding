@@ -69,7 +69,7 @@ export function FooterSection({ lang }: FooterSectionProps) {
         <div className="w-[min(176px,42vw)] aspect-[3/4] mx-auto mt-2 mb-5 mughal-arch drop-shadow-[0_0_28px_rgba(255,230,170,0.32)]">
           <img
             src={IMAGES.couplePalace}
-            alt="Riya and Pankaj"
+            alt="Bhupesh and Seema"
             loading="lazy"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover object-[50%_38%]"
