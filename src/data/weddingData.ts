@@ -133,7 +133,7 @@ export const CELEBRATION_EVENT: VenueEvent = {
   directions:
     'From Bus Stand/Railway Station - by road from Jodhpur, take Jaipur Road (NH25) through Paota, Banar, Dangiyawas towards Bilara; From Airport - by road from Jhalamand Circle, Shatabdi Circle take Jodhpur Ring Road through Jaleli, Dangiyawas towards Bilara; the venue is near the Kaparda.',
   about:
-    'With the blessings of Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa and Smt. Tarawati & Late Shri Dr. Mamraj Nain — the pheras beneath a royal floral mandap, followed by dinner. The night two families become one.',
+    'With the blessings of Smt. Tarawati & Late Shri Dr. Mamraj Nain and Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa — the pheras beneath a royal floral mandap, followed by dinner. The night two families become one.',
   mapUrl:
     'https://maps.app.goo.gl/78vXg2XrmdCqUQEa7',
   image: IMAGES.shivParvatiWedding,
