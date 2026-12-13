@@ -12,6 +12,7 @@ import { StorySection } from './components/StorySection';
 import { VenueModal } from './components/VenueModal';
 import { WelcomeSection } from './components/WelcomeSection';
 import { type Lang } from './data/weddingData';
+import { installContentProtection } from './utils/contentProtection';
 import { raagMusic } from './utils/raagMusic';
 import { resolveInitialLang, translate } from './utils/weddingLogic';
 
@@ -52,6 +53,11 @@ export default function App() {
       // Ignore storage restrictions
     }
   }, [lang]);
+
+  // Enforce right-click, image-download, copy, and DevTools/inspect shortcut protections
+  useEffect(() => {
+    return installContentProtection();
+  }, []);
 
   // Lock body scroll while entrance gate is covering screen
   useEffect(() => {

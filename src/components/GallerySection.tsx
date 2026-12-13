@@ -98,6 +98,7 @@ export function GallerySection({
                       src={photo.src}
                       alt={translate(photo.title, lang)}
                       loading="lazy"
+                      draggable={false}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       style={{ objectPosition: photo.objectPosition }}
@@ -160,12 +161,16 @@ export function GallerySection({
           </button>
 
           <figure className="relative z-10 m-0 max-w-[90vw] max-h-[86svh] flex flex-col items-center gap-3.5">
-            <img
-              src={activePhoto.src}
-              alt={translate(activePhoto.title, lang)}
-              referrerPolicy="no-referrer"
-              className="max-w-[90vw] max-h-[76svh] w-auto h-auto rounded-[10px] shadow-[0_40px_90px_rgba(0,0,0,0.65)]"
-            />
+            <div className="relative">
+              <img
+                src={activePhoto.src}
+                alt={translate(activePhoto.title, lang)}
+                draggable={false}
+                referrerPolicy="no-referrer"
+                className="max-w-[90vw] max-h-[76svh] w-auto h-auto rounded-[10px] shadow-[0_40px_90px_rgba(0,0,0,0.65)]"
+              />
+              <div aria-hidden="true" className="absolute inset-0 z-10" />
+            </div>
             <figcaption className="font-serif-royal italic text-[1.22rem] text-[var(--champ)] text-center">
               {translate(activePhoto.title, lang)}
               <span className="ml-3 font-caps-royal not-italic text-[0.65rem] tracking-[0.26em] text-[var(--gold-l)]/80 tabular-nums">

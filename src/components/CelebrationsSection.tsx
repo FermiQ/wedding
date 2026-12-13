@@ -1,6 +1,7 @@
 import React, { useMemo, useRef } from 'react';
 import { MapPin } from 'lucide-react';
 import { CELEBRATION_EVENT, type Lang } from '../data/weddingData';
+import { sanitizeExternalUrl } from '../utils/contentProtection';
 import { translate } from '../utils/weddingLogic';
 import { CrownMarkerIcon } from './SacredSvgs';
 
@@ -119,6 +120,7 @@ export function CelebrationsSection({ lang, onOpenVenue }: CelebrationsSectionPr
                 src={CELEBRATION_EVENT.image}
                 alt={CELEBRATION_EVENT.imageAlt}
                 loading="lazy"
+                draggable={false}
                 referrerPolicy="no-referrer"
                 className="absolute inset-0 w-full h-full object-cover object-[50%_28%] transition-transform duration-700 group-hover:scale-105"
               />
@@ -209,9 +211,9 @@ export function CelebrationsSection({ lang, onOpenVenue }: CelebrationsSectionPr
                   <span aria-hidden="true">→</span>
                 </button>
                 <a
-                  href={CELEBRATION_EVENT.mapUrl}
+                  href={sanitizeExternalUrl(CELEBRATION_EVENT.mapUrl, ['https:'])}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="btn-gold-royal"
                 >
                   <MapPin className="w-4 h-4 shrink-0" aria-hidden="true" />

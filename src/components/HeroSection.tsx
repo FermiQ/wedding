@@ -20,6 +20,7 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
         <img
           src={IMAGES.heroTemple}
           alt="Painting of a royal temple garden with a white pavilion and blooming pink lotuses"
+          draggable={false}
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center"
           style={{ animation: 'kenburns 28s ease-in-out infinite alternate' }}

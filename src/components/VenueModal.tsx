@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { MapPin, Route, X } from 'lucide-react';
 import { CELEBRATION_EVENT, type Lang } from '../data/weddingData';
+import { sanitizeExternalUrl } from '../utils/contentProtection';
 import { translate } from '../utils/weddingLogic';
 
 interface VenueModalProps {
@@ -70,6 +71,7 @@ export function VenueModal({ open, onClose, lang }: VenueModalProps) {
           <img
             src={CELEBRATION_EVENT.image}
             alt={CELEBRATION_EVENT.venueName}
+            draggable={false}
             referrerPolicy="no-referrer"
             className="absolute inset-0 w-full h-full object-cover object-[50%_26%]"
           />
@@ -105,9 +107,9 @@ export function VenueModal({ open, onClose, lang }: VenueModalProps) {
 
           <div className="mt-5">
             <a
-              href={CELEBRATION_EVENT.mapUrl}
+              href={sanitizeExternalUrl(CELEBRATION_EVENT.mapUrl, ['https:'])}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer nofollow"
               className="btn-gold-royal"
             >
               {translate('OPEN IN GOOGLE MAPS ↗', lang)}

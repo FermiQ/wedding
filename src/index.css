@@ -50,6 +50,31 @@ body {
   line-height: 1.7;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+img,
+svg,
+canvas,
+picture,
+figure {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+
+img {
+  pointer-events: none;
+}
+
+@media print {
+  html,
+  body {
+    display: none !important;
+  }
 }
 
 :focus-visible {

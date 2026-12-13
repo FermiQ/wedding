@@ -179,6 +179,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
               src={IMAGES.coupleGarden}
               alt="Bhupesh and Seema laughing together in a garden"
               loading="lazy"
+              draggable={false}
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-[50%_20%]"
             />

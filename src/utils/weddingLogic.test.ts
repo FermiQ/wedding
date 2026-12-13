@@ -26,7 +26,7 @@ test('getCountdownParts computes padded time units and progress ratios', () => {
 
 test('getCountdownParts clamps past dates to zero and sets isComplete', () => {
   const target = '2026-12-28T19:00:00+05:30';
-  const after = new Date('2026-12-13T00:00:00+05:30').getTime();
+  const after = new Date('2026-12-29T00:00:00+05:30').getTime();
   const parts = getCountdownParts(target, after);
 
   assert.equal(parts.days, '00');

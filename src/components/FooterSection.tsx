@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { IMAGES, WEDDING_CONFIG, type Lang } from '../data/weddingData';
+import { sanitizeExternalUrl } from '../utils/contentProtection';
 import { translate } from '../utils/weddingLogic';
 import { NightSkyCanvas } from './NightSkyCanvas';
 import { LotusSvg } from './SacredSvgs';
@@ -71,6 +72,7 @@ export function FooterSection({ lang }: FooterSectionProps) {
             src={IMAGES.couplePalace}
             alt="Bhupesh and Seema"
             loading="lazy"
+            draggable={false}
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover object-[50%_38%]"
           />
@@ -131,14 +133,14 @@ export function FooterSection({ lang }: FooterSectionProps) {
       <p className="relative z-10 mt-3 mb-2 px-4 font-serif-royal text-[clamp(1.05rem,1.7vw,1.22rem)] text-[#F1E3C6]">
         {translate('For coordination · Mobile No.:', lang)}{' '}
         <a
-          href={WEDDING_CONFIG.coordinationPhones[0].href}
+          href={sanitizeExternalUrl(WEDDING_CONFIG.coordinationPhones[0].href, ['tel:'])}
           className="text-[var(--gold-l)] font-semibold no-underline border-b border-[#B8893B]/55 whitespace-nowrap"
         >
           {WEDDING_CONFIG.coordinationPhones[0].display}
         </a>{' '}
         {translate('or', lang)}{' '}
         <a
-          href={WEDDING_CONFIG.coordinationPhones[1].href}
+          href={sanitizeExternalUrl(WEDDING_CONFIG.coordinationPhones[1].href, ['tel:'])}
           className="text-[var(--gold-l)] font-semibold no-underline border-b border-[#B8893B]/55 whitespace-nowrap"
         >
           {WEDDING_CONFIG.coordinationPhones[1].display}

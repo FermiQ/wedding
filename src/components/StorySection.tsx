@@ -123,6 +123,7 @@ export function StorySection({ lang }: StorySectionProps) {
                             src={chapter.image}
                             alt={chapter.imageAlt}
                             loading="lazy"
+                            draggable={false}
                             referrerPolicy="no-referrer"
                             className="w-full h-full object-cover"
                             style={{ objectPosition: chapter.objectPosition }}
