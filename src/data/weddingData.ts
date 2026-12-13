@@ -203,7 +203,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'SCROLL TO BEGIN': 'आगे देखने के लिए स्क्रॉल करें',
   Swagatam: 'स्वागतम्',
   Welcome: 'सुस्वागतम्',
-  'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
+  'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
   'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
   'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Grandson': 'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson': 'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
