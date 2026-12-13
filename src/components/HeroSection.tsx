@@ -94,11 +94,11 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
             decorative
             className="w-[1.05em] h-[1.05em] inline-block shrink-0 drop-shadow-[0_2px_4px_rgba(90,30,40,0.22)]"
           />
-          <span>{translate(WEDDING_CONFIG.bride, lang)}</span>
+          <span>{translate(WEDDING_CONFIG.groom, lang)}</span>
           <span className="font-script-royal text-[0.82em] text-[var(--gold)] leading-none mx-0.5">
             &amp;
           </span>
-          <span>{translate(WEDDING_CONFIG.groom, lang)}</span>
+          <span>{translate(WEDDING_CONFIG.bride, lang)}</span>
         </h1>
 
         <p className="mt-1.5 font-serif-royal italic text-[clamp(1.15rem,2.1vw,1.5rem)] text-[#3B2A1E] max-w-xl">

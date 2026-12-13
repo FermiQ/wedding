@@ -81,7 +81,7 @@ export function FooterSection({ lang }: FooterSectionProps) {
             lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
           }`}
         >
-          {translate(WEDDING_CONFIG.bride, lang)} &amp; {translate(WEDDING_CONFIG.groom, lang)}
+          {translate(WEDDING_CONFIG.groom, lang)} &amp; {translate(WEDDING_CONFIG.bride, lang)}
         </div>
 
         <div className="mt-6 font-caps-royal text-[clamp(0.8rem,1.5vw,0.98rem)] tracking-[0.32em] text-[#F1E3C6] uppercase leading-loose">

@@ -136,7 +136,7 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
 
           <p className="mt-3 mb-4 mx-auto max-w-[620px] font-serif-royal italic text-[1.12rem] text-[var(--muted)] leading-relaxed">
             {translate(
-              'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Niece',
+              'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Grandson',
               lang
             )}
           </p>
@@ -146,10 +146,10 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
               lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
             }`}
           >
-            {translate(WEDDING_CONFIG.brideFullName, lang)}
+            {translate(WEDDING_CONFIG.groomFullName, lang)}
           </div>
           <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
-            {translate(WEDDING_CONFIG.brideParents, lang)}
+            {translate(WEDDING_CONFIG.groomParents, lang)}
           </div>
 
           <div className="divider-royal my-3.5 text-lg" aria-hidden="true">
@@ -161,10 +161,10 @@ export function WelcomeSection({ lang }: WelcomeSectionProps) {
               lang === 'hi' ? 'font-deva-royal' : 'font-script-royal'
             }`}
           >
-            {translate(WEDDING_CONFIG.groomFullName, lang)}
+            {translate(WEDDING_CONFIG.brideFullName, lang)}
           </div>
           <div className="mt-1 font-serif-royal italic text-[clamp(0.98rem,1.6vw,1.15rem)] text-[var(--muted)]">
-            {translate(WEDDING_CONFIG.groomParents, lang)}
+            {translate(WEDDING_CONFIG.brideParents, lang)}
           </div>
 
           <p className="mt-5 mb-0 font-serif-royal italic text-[clamp(1.12rem,1.9vw,1.32rem)] text-[var(--muted)]">

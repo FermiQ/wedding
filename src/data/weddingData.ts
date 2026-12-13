@@ -123,7 +123,7 @@ export const CELEBRATION_EVENT: VenueEvent = {
   titleFirst: 'Wedding',
   titleSecond: 'Ceremony',
   modalEyebrow: 'Event II · Wedding Ceremony',
-  modalTitle: 'Seema weds Bhupesh',
+  modalTitle: 'Bhupesh weds Seema',
   dateLabel: 'Monday, 28th December, 2026',
   modalWhen: 'Monday, 28th December 2026 · Dinner 7:00 PM onwards',
   schedule: [{ label: 'Dinner', time: '07:00 PM onwards' }],
@@ -296,7 +296,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   "Your presence is the most precious gift. We can't wait to celebrate under the stars with you - see you in December.":
     'आपकी उपस्थिति ही हमारे लिए सबसे अनमोल उपहार है। सितारों तले आपके साथ उत्सव मनाने की प्रतीक्षा है — दिसंबर में मिलते हैं।',
   'With warm regards,': 'सप्रेम अभिवादन,',
-  'The Nain Family': 'नैण परिवार',
+  'The Nain Family': 'कीर्ताणी नैण परिवार',
   'For coordination · Mobile No.:': 'समन्वय हेतु · मोबाइल नं.:',
   or: 'या',
   'Raag Bhupali': 'राग भूपाली',
