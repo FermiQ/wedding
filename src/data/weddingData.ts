@@ -192,20 +192,20 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 ];
 
 export const HI_TRANSLATIONS: Record<string, string> = {
-  'Bhupesh & Seema · Shubh Vivah · December 2026': 'भूपेश & सीमा  · शुभ विवाह · दिसंबर 2026',
+  'Bhupesh & Seema · Shubh Vivah · December 2026': 'भूपेश & सीमा  · शुभ विवाह  एवं  शुभ मुकलावा· दिसंबर 2026',
   Bhupesh: 'भूपेश',
   Seema: 'सीमा',
   'Bhupesh Nain': 'भूपेश नैण',
   'Seema Khawa': 'सीमा खावा',
   'OPENING THE GATES…': 'द्वार खुल रहे हैं…',
-  'TAP THE SEAL TO ENTER': 'प्रवेश के लिए मुहर पर टैप करें',
-  'request the honour of your gracious presence': 'आपकी गरिमामयी उपस्थिति की कामना करते हैं',
+  'TAP THE SEAL TO ENTER': 'प्रवेश के लिए मुहर पर थपथपाहट करें',
+  'request the honour of your gracious presence': 'आपकी गरिमामयी उपस्थिति का अनुरोध है',
   'SCROLL TO BEGIN': 'आगे देखने के लिए स्क्रॉल करें',
   Swagatam: 'स्वागतम्',
   Welcome: 'सुस्वागतम्',
   'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
   'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson':
-    'अपने प्रिय सुपोत्र के शुभ विवाह समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
+    'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)': '(सुपुत्र श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण)',
   '(D/o Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa)': '(सुपुत्री श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा)',
   'request the pleasure of your company at their wedding':
@@ -214,25 +214,25 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'Written in the stars, told in four chapters': 'सितारों में लिखी, चार अध्यायों में कही',
   'I · TWO PATHS': 'I · दो राहें',
   'Before we knew': 'जब हम अनजान थे',
-  'Two souls, two families, two different cities — and a quiet plan the universe had written long before either of us knew it.': 'दो आत्माएँ, दो परिवार, दो अलग शहर — और एक ख़ामोश योजना, जो क़ुदरत ने हमारे जानने से बहुत पहले लिख दी थी।',
-  'Some souls just understand each other upon meeting.': 'कुछ आत्माएँ मिलते ही एक-दूसरे को समझ जाती हैं।',
+  'Two souls, two families, two different cities — and a quiet plan the universe had written long before either of us knew it.': 'दो आत्माएं, दो परिवार, दो अलग-अलग शहर — और एक खामोश योजना, जिसे ब्रह्मांड ने बहुत पहले ही लिख दिया था, इससे पहले कि हममें से किसी को भी इसका पता चलता।',
+  'Some souls just understand each other upon meeting.': 'कुछ आत्माएं तो बस मिलते ही एक-दूसरे को समझ जाती हैं।',
   destiny: 'नियति',
   'II · THE FIRST HELLO': 'II · पहली मुलाक़ात',
   'A conversation': 'एक बातचीत',
   'Meant to last a few minutes, it lasted until the stars came out — and somewhere between the laughter and the silences, we found home.':
-    'बस कुछ मिनटों की बात होनी थी, पर बातें तारे निकलने तक चलती रहीं — और उस हँसी और ख़ामोशी के बीच कहीं, हमें अपना घर मिल गया।',
+    'कुछ ही मिनट चलने वाली यह बात तारों के निकलने तक चलती रही — और हंसी-मज़ाक और खामोशियों के बीच, हमें अपना घर मिल गया।',
   'You are the answer to every prayer I have offered.': 'तुम मेरी हर प्रार्थना का उत्तर हो।',
   'the beginning': 'शुरुआत',
   'III · TWO FAMILIES': 'III · दो परिवार',
   'The blessing': 'आशीर्वाद',
   'Over chai, sweets and endless stories, two homes became one family — and our elders gave the blessing that makes everything sacred.':
-    'चाय, मिठाइयों और अनगिनत क़िस्सों के बीच दो घर एक परिवार बन गए — और बड़ों ने वह आशीर्वाद दिया जो सब कुछ पावन कर देता है।',
+    'चाय, मिठाइयों और अनगिनत किस्सों के बीच, दो घर एक परिवार बन गए — और हमारे बुजुर्गों ने वह आशीर्वाद दिया, जिससे सब कुछ पवित्र हो गया।',
   'Where there is love, there is life.': 'जहाँ प्रेम है, वहीं जीवन है।',
   aashirwad: 'आशीर्वाद',
   'IV · FOREVER': 'IV · सदा के लिए',
   'Seven steps': 'सात फेरे',
   'Under the gaze of Mahadev and Gauri, we take seven steps around the sacred fire and walk into forever together.':
-    'महादेव और गौरी की छत्रछाया में, हम पवित्र अग्नि के सात फेरे लेकर सदा के लिए एक साथ चल पड़ते हैं।',
+    'महादेव और महागौरी की छत्रछाया में, हम पवित्र अग्नि के सात फेरे लेकर सदा के लिए एक साथ चल पड़ते हैं।',
   'Saat phere, saat vachan — ek jeevan.': 'सात फेरे, सात वचन — एक जीवन।',
   saptapadi: 'सप्तपदी',
   'TAP TO FLIP': 'पलटने के लिए टैप करें',
@@ -256,7 +256,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'Monday, 28th December 2026 · Dinner 7:00 PM onwards':
     'सोमवार, 28 दिसंबर 2026 · रात्रि भोज शाम 7:00 बजे से',
   'With the blessings of Smt. Tarawati & Late Shri Dr. Mamraj Nain and Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa — the pheras beneath a royal floral mandap, followed by dinner. The night two families become one.':
-    'श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण  तथा श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा) के आशीर्वाद से — शाही पुष्प मंडप के नीचे फेरे, और उसके बाद रात्रि भोज। वह रात जब दो परिवार एक हो जाएँगे।',
+    'श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण  तथा श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा) के आशीर्वाद से — फूलों से सजे एक भव्य मंडप के नीचे फेरे होंगे, जिसके बाद रात्रिभोज का आयोजन है। इस रात दो परिवार एक हो जाएंगे।',
   'Jodhpur, Rajasthan, INDIA — Junki Ki Dhani, Rawar.':
     'जोधपुर, राजस्थान, भारत, — जूनकी की ढाणी, रावर।',
   'From Bus Stand/Railway Station - by road from Jodhpur, take Jaipur Road (NH25) through Paota, Banar, Dangiyawas towards Bilara; From Airport - by road from Jhalamand Circle, Shatabdi Circle take Jodhpur Ring Road through Jaleli Toll Plaza, Dangiyawas towards Bilara; the venue is near the Kaparda.':
@@ -292,7 +292,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   "Your presence is the most precious gift. We can't wait to celebrate under the stars with you - see you in December.":
     'आपकी उपस्थिति ही हमारे लिए सबसे अनमोल उपहार है। सितारों तले आपके साथ उत्सव मनाने की प्रतीक्षा है — दिसंबर में मिलते हैं।',
   'With warm regards,': 'सप्रेम अभिवादन,',
-  'The Nain Family': 'कीर्ताणी नैण परिवार',
+  'The Kirtani Nain Family': 'कीर्ताणी नैण परिवार',
   'For coordination · Mobile No.:': 'समन्वय हेतु · मोबाइल नं.:',
   or: 'या',
   'Raag Bhupali': 'राग भूपाली',
