@@ -1,0 +1,541 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #fbf7ee;
+  --warm: #fffdf8;
+  --champ: #f1e3c6;
+  --beige: #eadfcb;
+  --sand: #e2d3b6;
+  --gold: #b8893b;
+  --gold-l: #e2c07a;
+  --gold-d: #7e5a1c;
+  --foil: linear-gradient(
+    110deg,
+    #7e5a1c 0%,
+    #c9a04f 22%,
+    #f7e6ae 40%,
+    #b8893b 55%,
+    #eed48c 72%,
+    #7e5a1c 100%
+  );
+  --emerald: #0e3a31;
+  --emerald-l: #1c5a4a;
+  --burg: #4e0f20;
+  --burg-l: #7a1f37;
+  --ink: #2b1d14;
+  --muted: #6e5c49;
+  --serif: "Cormorant Garamond", "Tiro Devanagari Hindi", Georgia, serif;
+  --caps: "Cinzel", "Cormorant Garamond", "Tiro Devanagari Hindi", serif;
+  --sans: "Jost", "Helvetica Neue", "Tiro Devanagari Hindi", system-ui, sans-serif;
+  --script: "Great Vibes", "Tiro Devanagari Hindi", cursive;
+  --deva: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  --marble: radial-gradient(ellipse at 20% 15%, rgba(255, 255, 255, 0.72), transparent 55%),
+    radial-gradient(ellipse at 82% 78%, rgba(226, 192, 122, 0.16), transparent 52%);
+  --jaali: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%23D9B26A' stroke-opacity='.35' stroke-width='.8'%3E%3Ccircle cx='0' cy='0' r='32'/%3E%3Ccircle cx='64' cy='0' r='32'/%3E%3Ccircle cx='0' cy='64' r='32'/%3E%3Ccircle cx='64' cy='64' r='32'/%3E%3Ccircle cx='32' cy='32' r='32'/%3E%3Ccircle cx='32' cy='32' r='3'/%3E%3C/svg%3E");
+  --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Typography helpers */
+.font-serif-royal {
+  font-family: var(--serif);
+}
+.font-caps-royal {
+  font-family: var(--caps);
+}
+.font-script-royal {
+  font-family: var(--script);
+}
+.font-deva-royal {
+  font-family: var(--deva);
+}
+
+.eyebrow-royal {
+  font-family: var(--caps);
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--gold-d);
+}
+
+.h-lg-royal {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.foil-text {
+  background: var(--foil);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: foilShift 9s linear infinite;
+}
+
+.foil-bg {
+  background: var(--foil);
+  background-size: 200% 100%;
+}
+
+.divider-royal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px auto;
+  color: var(--gold);
+}
+.divider-royal::before,
+.divider-royal::after {
+  content: "";
+  height: 1px;
+  width: min(110px, 22vw);
+  background: linear-gradient(90deg, transparent, var(--gold-l), transparent);
+}
+
+/* Keyframes */
+@keyframes foilShift {
+  to {
+    background-position: -220% 0;
+  }
+}
+
+@keyframes slowSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sealPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 2px #f7e6ae,
+      0 0 0 9px rgba(184, 137, 59, 0.35),
+      0 0 50px 8px rgba(255, 200, 110, 0.3),
+      0 30px 60px -20px rgba(0, 0, 0, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 0 2px #f7e6ae,
+      0 0 0 14px rgba(184, 137, 59, 0.22),
+      0 0 85px 20px rgba(255, 200, 110, 0.48),
+      0 30px 60px -20px rgba(0, 0, 0, 0.6);
+  }
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.1) translate3d(-1%, -0.8%, 0);
+  }
+}
+
+@keyframes sunRays {
+  to {
+    transform: rotate(4deg) scale(1.08);
+  }
+}
+
+@keyframes garlandSway {
+  from {
+    transform: rotate(-2.2deg);
+  }
+  to {
+    transform: rotate(2.2deg);
+  }
+}
+
+@keyframes silkDrift {
+  from {
+    transform: skewY(0) scaleX(1);
+  }
+  to {
+    transform: skewY(1.4deg) scaleX(1.05);
+  }
+}
+
+@keyframes wheelDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes calligWrite {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes calligFill {
+  to {
+    fill: url(#goldGrad);
+    stroke-width: 0.4;
+  }
+}
+
+@keyframes fogDrift {
+  from {
+    transform: translateX(-6%);
+  }
+  to {
+    transform: translateX(6%);
+  }
+}
+
+@keyframes lanternRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+  10% {
+    opacity: 0.88;
+  }
+  85% {
+    opacity: 0.78;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx, 30px), -115vh, 0);
+  }
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pondRipple {
+  0% {
+    transform: scale(0.3);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+@keyframes eqBar {
+  from {
+    height: 3px;
+  }
+  to {
+    height: 15px;
+  }
+}
+
+@keyframes tickPop {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Marigold Garlands */
+.garland {
+  position: absolute;
+  top: -8px;
+  width: 14px;
+  height: var(--h, 30vh);
+  z-index: 2;
+  transform-origin: top center;
+  animation: garlandSway var(--d, 6s) ease-in-out infinite alternate;
+  background:
+    radial-gradient(circle at 50% 50%, #f59e0b 0 5.5px, #d97706 6px, transparent 7px) 0 0 / 14px 14px repeat-y,
+    radial-gradient(circle at 50% 50%, #fbbf24 0 5.5px, #e9a512 6px, transparent 7px) 0 7px / 14px 14px repeat-y;
+  filter: drop-shadow(0 3px 3px rgba(120, 60, 0, 0.25));
+  pointer-events: none;
+}
+.garland::after {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  width: 22px;
+  height: 26px;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 50% 30%, #f7e6ae, #b8893b 55%, #7e5a1c);
+  clip-path: polygon(50% 0, 64% 18%, 100% 100%, 0 100%, 36% 18%);
+  border-radius: 2px;
+}
+
+/* Silk Curtains */
+.silk-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 12vw;
+  z-index: 1;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 250, 240, 0) 0 18px,
+    rgba(255, 250, 240, 0.5) 26px,
+    rgba(230, 210, 170, 0.3) 34px,
+    rgba(255, 250, 240, 0) 44px
+  );
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent);
+  mask-image: linear-gradient(180deg, #000 55%, transparent);
+  opacity: 0.72;
+}
+.silk-curtain.left {
+  left: 0;
+  transform-origin: left;
+  animation: silkDrift 9s ease-in-out infinite alternate;
+}
+.silk-curtain.right {
+  right: 0;
+  transform-origin: right;
+  animation: silkDrift 11s ease-in-out infinite alternate-reverse;
+}
+
+/* Welcome calligraphy stroke */
+.callig-svg text {
+  font-family: var(--script);
+  font-size: 148px;
+  fill: transparent;
+  stroke: var(--gold);
+  stroke-width: 1.2;
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+}
+.callig-svg.drawn text {
+  animation:
+    calligWrite 3.2s var(--ease) forwards,
+    calligFill 1.4s 2s forwards;
+}
+
+/* Arch Clip */
+.mughal-arch {
+  clip-path: url(#archClip);
+}
+
+/* 3D Story Flip Card */
+.flip-card {
+  perspective: 1400px;
+}
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.95s var(--ease);
+}
+.flip-card.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+@media (hover: hover) and (pointer: fine) {
+  .flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+  .flip-card.flipped:hover .flip-inner {
+    transform: rotateY(0deg);
+  }
+}
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 200px 200px 18px 18px;
+  overflow: hidden;
+  border: 1px solid rgba(226, 192, 122, 0.5);
+  box-shadow: 0 36px 65px -28px rgba(0, 0, 0, 0.7);
+}
+.flip-face.back {
+  transform: rotateY(180deg);
+  background: radial-gradient(circle at 50% 30%, #7a1f37, #3e0b19);
+}
+.flip-face.back::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(226, 192, 122, 0.5);
+  border-radius: 190px 190px 12px 12px;
+  pointer-events: none;
+}
+
+/* Rising Sky Lanterns */
+.sky-lantern {
+  position: absolute;
+  bottom: -70px;
+  width: 22px;
+  height: 32px;
+  border-radius: 7px 7px 10px 10px;
+  background: radial-gradient(ellipse at 50% 60%, #ffe7a8, #f2a23a 60%, #b4531a);
+  box-shadow:
+    0 0 22px 8px rgba(255, 190, 90, 0.42),
+    0 0 56px 18px rgba(255, 170, 70, 0.16);
+  animation: lanternRise linear infinite;
+  opacity: 0;
+}
+.sky-lantern::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 4px;
+  right: 4px;
+  height: 5px;
+  border-radius: 2px;
+  background: #7e5a1c;
+}
+
+/* Gold Foil Action Button */
+.btn-gold-royal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 26px;
+  border-radius: 40px;
+  border: 0;
+  background: var(--foil);
+  background-size: 200% 100%;
+  color: #2e1d07;
+  font-family: var(--caps);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  font-weight: 600;
+  box-shadow:
+    0 14px 30px -12px rgba(140, 95, 25, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transition:
+    background-position 0.8s var(--ease),
+    transform 0.25s var(--ease);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn-gold-royal:hover {
+  background-position: 100% 0;
+  transform: translateY(-2px);
+}
+
+/* Glowing Moon */
+.royal-moon {
+  position: absolute;
+  top: 8%;
+  right: 11%;
+  width: clamp(64px, 8.5vw, 114px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fffbef, #f2e6c8 55%, #d9c79e);
+  box-shadow:
+    0 0 50px 12px rgba(255, 244, 214, 0.35),
+    0 0 150px 55px rgba(200, 210, 255, 0.12);
+}
+.royal-moon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 62% 60%, rgba(170, 150, 110, 0.25) 0 9%, transparent 10%),
+    radial-gradient(circle at 35% 62%, rgba(170, 150, 110, 0.18) 0 6%, transparent 7%),
+    radial-gradient(circle at 55% 30%, rgba(170, 150, 110, 0.15) 0 5%, transparent 6%);
+}
+
+/* Lotus bloom animation */
+.lotus-petal {
+  transform-origin: 100px 150px;
+  transform: scale(0.18) rotate(0deg);
+  transition: transform 2s var(--ease);
+}
+.lotus-bloomed .lotus-petal {
+  transform: scale(1) rotate(var(--r, 0deg));
+}
+
+/* Countdown tick */
+.cd-tick {
+  animation: tickPop 0.45s var(--ease);
+}
+
+/* Equalizer bars */
+.eq-bar {
+  width: 2px;
+  height: 4px;
+  background: var(--gold);
+  border-radius: 1px;
+}
+.eq-playing .eq-bar {
+  animation: eqBar 0.85s ease-in-out infinite alternate;
+}
+.eq-playing .eq-bar:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.eq-playing .eq-bar:nth-child(3) {
+  animation-delay: 0.45s;
+}
+.eq-playing .eq-bar:nth-child(4) {
+  animation-delay: 0.1s;
+}
+
+/* Hindi Devanagari typographic refinements */
+html[lang="hi"] body *:not([data-lang-switch] button) {
+  letter-spacing: normal !important;
+  text-transform: none !important;
+}
+html[lang="hi"] .callig-svg text {
+  font-family: var(--deva);
+  font-size: 112px;
+}
+html[lang="hi"] .eyebrow-royal {
+  font-family: var(--deva);
+  font-size: 0.92rem;
+}
+html[lang="hi"] .btn-gold-royal {
+  font-family: var(--deva);
+  font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+}
