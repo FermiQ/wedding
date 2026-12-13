@@ -55,7 +55,7 @@ export const WEDDING_CONFIG = {
   groom: 'Bhupesh',
   brideFullName: 'Seema Khawa',
   groomFullName: 'Bhupesh Nain',
-  brideParents: '(D/o Smt. Rampyari & Shri Bhagwan Ram Khawa)',
+  brideParents: '(D/o Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa)',
   groomParents: '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)',
   hostName: 'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia',
   familyRegards: 'The Kirtani Nain Family',
@@ -203,7 +203,9 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'SCROLL TO BEGIN': 'आगे देखने के लिए स्क्रॉल करें',
   Swagatam: 'स्वागतम्',
   Welcome: 'सुस्वागतम्',
+  'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
   'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
+  'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved Grandson': 'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson': 'अपने प्रिय सुपोत्र के शुभ विवाह एवं  शुभ मुकलावा समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)': '(सुपुत्र श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण)',
   '(D/o Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa)': '(सुपुत्री श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा)',
@@ -245,6 +247,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   Dinner: 'रात्रि भोज',
   '07:00 PM onwards': 'शाम 7:00 बजे से',
   VENUE: 'स्थल',
+  'Harsukh Ba Ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, INDIA': 'हरसुख बा की ग्वाडी, जूनकी की ढाणी, रावर, जोधपुर, राजस्थान, भारत',
   'Harsukh ba ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, Rajasthan, INDIA': 'हरसुख बा की ग्वाडी, जूनकी की ढाणी, रावर, जोधपुर, राजस्थान, भारत',
   'Junki Ki Dhani': 'जूनकी की ढाणी',
   'VENUE DETAILS': 'स्थल विवरण',
@@ -254,11 +257,15 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'Monday, 28th December 2026 · Dinner 7:00 PM onwards':
     'सोमवार, 28 दिसंबर 2026 · रात्रि भोज शाम 7:00 बजे से',
   'With the blessings of Smt. Tarawati & Late Shri Dr. Mamraj Nain and Smt. Rampyari Khawa & Shri Bhagwan Ram Khawa — the pheras beneath a royal floral mandap, followed by dinner. The night two families become one.':
-    'श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण  तथा श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा) के आशीर्वाद से — फूलों से सजे एक भव्य मंडप के नीचे फेरे होंगे, जिसके बाद रात्रिभोज का आयोजन है। इस रात दो परिवार एक हो जाएंगे।',
+    'श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण  तथा श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा के आशीर्वाद से — फूलों से सजे एक भव्य मंडप के नीचे फेरे होंगे, जिसके बाद रात्रिभोज का आयोजन है। इस रात दो परिवार एक हो जाएंगे।',
+  'Harsukh Ba Ki Gwadi — Junki Ki Dhani, Rawar, Jodhpur, INDIA.':
+    'हरसुख बा की ग्वाडी — जूनकी की ढाणी, रावर, जोधपुर, भारत।',
   'Jodhpur, Rajasthan, INDIA — Junki Ki Dhani, Rawar.':
     'जोधपुर, राजस्थान, भारत, — जूनकी की ढाणी, रावर।',
+  'From Bus Stand/Railway Station - by road from Jodhpur, take Jaipur Road (NH25) through Paota, Banar, Dangiyawas towards Bilara; From Airport - by road from Jhalamand Circle, Shatabdi Circle take Jodhpur Ring Road through Jaleli, Dangiyawas towards Bilara; the venue is near the Kaparda.':
+    'बस स्टैंड/रेलवे स्टेशन से - जोधपुर से सड़क मार्ग द्वारा, पावटा, बनाड़ और डांगियावास होते हुए जयपुर रोड (NH25) से बिलाड़ा की ओर जाएं; हवाई अड्डे से - झालामंड सर्कल और शताब्दी सर्कल से सड़क मार्ग द्वारा, जलेली टोल प्लाज़ा और डांगियावास होते हुए जोधपुर रिंग रोड से बिलाड़ा की ओर जाएं; आयोजन स्थल कपारडा के पास है।',
   'From Bus Stand/Railway Station - by road from Jodhpur, take Jaipur Road (NH25) through Paota, Banar, Dangiyawas towards Bilara; From Airport - by road from Jhalamand Circle, Shatabdi Circle take Jodhpur Ring Road through Jaleli Toll Plaza, Dangiyawas towards Bilara; the venue is near the Kaparda.':
-    'बस स्टैंड/रेलवे स्टेशन से - जोधपुर से सड़क मार्ग द्वारा, पावटा, बनाड़ और डांगियावास होते हुए जयपुर रोड (NH25) से बिलाड़ा की ओर जाएं; हवाई अड्डे से - झालामंड सर्कल और शताब्दी सर्कल से सड़क मार्ग द्वारा, जलेली टोल प्लाज़ा और डांगियावास होते हुए जोधपुर रिंग रोड से बिलाड़ा की ओर जाएं; आयोजन स्थल कपारडा के पास है।। ',
+    'बस स्टैंड/रेलवे स्टेशन से - जोधपुर से सड़क मार्ग द्वारा, पावटा, बनाड़ और डांगियावास होते हुए जयपुर रोड (NH25) से बिलाड़ा की ओर जाएं; हवाई अड्डे से - झालामंड सर्कल और शताब्दी सर्कल से सड़क मार्ग द्वारा, जलेली टोल प्लाज़ा और डांगियावास होते हुए जोधपुर रिंग रोड से बिलाड़ा की ओर जाएं; आयोजन स्थल कपारडा के पास है।',
   DIRECTIONS: 'मार्गदर्शन',
   'OPEN IN GOOGLE MAPS ↗': 'गूगल मैप्स में खोलें ↗',
   'The Gallery': 'यादों की गैलरी',

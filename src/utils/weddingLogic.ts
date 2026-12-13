@@ -53,7 +53,11 @@ export function resolveInitialLang(
   return primary.startsWith('hi') ? 'hi' : 'en';
 }
 
+const HI_TRANSLATIONS_LOWER: Record<string, string> = Object.fromEntries(
+  Object.entries(HI_TRANSLATIONS).map(([key, value]) => [key.trim().toLowerCase(), value])
+);
+
 export function translate(text: string, lang: Lang): string {
   if (lang === 'en') return text;
-  return HI_TRANSLATIONS[text] ?? text;
+  return HI_TRANSLATIONS[text] ?? HI_TRANSLATIONS_LOWER[text.trim().toLowerCase()] ?? text;
 }

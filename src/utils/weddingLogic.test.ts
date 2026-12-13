@@ -6,6 +6,7 @@ import {
   translate,
   wrapGalleryIndex,
 } from './weddingLogic';
+import { CELEBRATION_EVENT, WEDDING_CONFIG } from '../data/weddingData';
 
 test('getCountdownParts computes padded time units and progress ratios', () => {
   const target = '2026-12-28T19:00:00+05:30';
@@ -55,4 +56,19 @@ test('translate returns English verbatim and Hindi localized string when availab
   assert.equal(translate('Dhanyavaad', 'hi'), 'धन्यवाद');
   assert.equal(translate('Our Story', 'hi'), 'हमारी कहानी');
   assert.equal(translate('Bhupesh & Seema', 'hi'), 'भूपेश & सीमा');
+  assert.equal(
+    translate(WEDDING_CONFIG.brideParents, 'hi'),
+    '(सुपुत्री श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा)'
+  );
+  assert.equal(
+    translate(WEDDING_CONFIG.groomParents, 'hi'),
+    '(सुपुत्र श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण)'
+  );
+  assert.notEqual(translate(WEDDING_CONFIG.hostName, 'hi'), WEDDING_CONFIG.hostName);
+  assert.notEqual(
+    translate(CELEBRATION_EVENT.venueName.toUpperCase(), 'hi'),
+    CELEBRATION_EVENT.venueName.toUpperCase()
+  );
+  assert.notEqual(translate(CELEBRATION_EVENT.address, 'hi'), CELEBRATION_EVENT.address);
+  assert.notEqual(translate(CELEBRATION_EVENT.directions, 'hi'), CELEBRATION_EVENT.directions);
 });
