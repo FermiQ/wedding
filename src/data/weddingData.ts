@@ -193,7 +193,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 
 export const HI_TRANSLATIONS: Record<string, string> = {
   'Bhupesh & Seema · Shubh Vivah · December 2026': 'भूपेश & सीमा  · शुभ विवाह · दिसंबर 2026',
-  'Bhupesh & Seema': 'भूपेश & सीमा ',
   Bhupesh: 'भूपेश',
   Seema: 'सीमा',
   'Bhupesh Nain': 'भूपेश नैण',
@@ -204,7 +203,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'SCROLL TO BEGIN': 'आगे देखने के लिए स्क्रॉल करें',
   Swagatam: 'स्वागतम्',
   Welcome: 'सुस्वागतम्',
-  'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर),
+  'Late Shri Laduram Nain & Bishnoi-Ratan Late Shri Sahiram Dharnia (Former MLA - Abohar)': 'स्वर्गीय श्री लादूराम नैण और बिश्नोई-रत्न स्वर्गीय श्री सहीराम धारणिया (पूर्व विधायक - अबोहर)',
   'Would be honoured to have your blessings and gracious presence on the auspicious occasion of the wedding ceremonies of his beloved grandson':
     'अपने प्रिय सुपोत्र के शुभ विवाह समारोह के पावन अवसर पर आपके आशीर्वाद एवं गरिमामयी उपस्थिति की कामना करते हैं',
   '(S/o Smt. Tarawati & Late Shri Dr. Mamraj Nain)': '(सुपुत्र श्रीमती तारावती एवं स्वर्गीय श्री डॉ. मामराज नैण)',
@@ -250,8 +249,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   Dinner: 'रात्रि भोज',
   '07:00 PM onwards': 'शाम 7:00 बजे से',
   VENUE: 'स्थल',
-  'Harsukh ba ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, Rajasthan, INDIA': 'हरसुख बा की ग्वाडी, जूनकी की ढाणी, रावर, जोधपुर, राजस्थान, भारत,
-  'Harsukh ba ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, Rajasthan, INDIA': 'हरसुख बा की ग्वाडी, जूनकी की ढाणी, रावर, जोधपुर, राजस्थान, भारत,
+  'Harsukh ba ki Gwadi, Junki Ki Dhani, Rawar, Jodhpur, Rajasthan, INDIA': 'हरसुख बा की ग्वाडी, जूनकी की ढाणी, रावर, जोधपुर, राजस्थान, भारत',
   'Junki Ki Dhani': 'जूनकी की ढाणी',
   'VENUE DETAILS': 'स्थल विवरण',
   LOCATION: 'लोकेशन',
