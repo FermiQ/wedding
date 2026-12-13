@@ -303,7 +303,7 @@ export function RoyalMonogram({
         strokeLinecap="round"
       />
       <circle cx="90" cy="156" r="2.8" fill="#B8893B" />
-      {/* Intertwined R & P */}
+      {/* Intertwined B & S */}
       <text
         x="62"
         y="108"
@@ -315,7 +315,7 @@ export function RoyalMonogram({
           fontWeight: 500,
         }}
       >
-        R
+        B
       </text>
       <text
         x="91"
@@ -340,7 +340,7 @@ export function RoyalMonogram({
           fontWeight: 500,
         }}
       >
-        P
+        S
       </text>
     </svg>
   );

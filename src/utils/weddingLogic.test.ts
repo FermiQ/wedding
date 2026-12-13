@@ -8,7 +8,7 @@ import {
 } from './weddingLogic';
 
 test('getCountdownParts computes padded time units and progress ratios', () => {
-  const target = '2026-12-12T19:00:00+05:30';
+  const target = '2026-12-28T19:00:00+05:30';
   const targetMs = new Date(target).getTime();
   // 2 days, 6 hours, 30 minutes, 15 seconds before target
   const now = targetMs - ((2 * 86400 + 6 * 3600 + 30 * 60 + 15) * 1000);
@@ -25,7 +25,7 @@ test('getCountdownParts computes padded time units and progress ratios', () => {
 });
 
 test('getCountdownParts clamps past dates to zero and sets isComplete', () => {
-  const target = '2026-12-12T19:00:00+05:30';
+  const target = '2026-12-28T19:00:00+05:30';
   const after = new Date('2026-12-13T00:00:00+05:30').getTime();
   const parts = getCountdownParts(target, after);
 
