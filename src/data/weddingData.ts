@@ -214,7 +214,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   'Written in the stars, told in four chapters': 'सितारों में लिखी, चार अध्यायों में कही',
   'I · TWO PATHS': 'I · दो राहें',
   'Before we knew': 'जब हम अनजान थे',
-  'Two souls, two families, two different cities — and a quiet plan the universe had written long before either of us knew it. : 'दो आत्माएँ, दो परिवार, दो अलग शहर — और एक ख़ामोश योजना, जो क़ुदरत ने हमारे जानने से बहुत पहले लिख दी थी।',
+  'Two souls, two families, two different cities — and a quiet plan the universe had written long before either of us knew it.': 'दो आत्माएँ, दो परिवार, दो अलग शहर — और एक ख़ामोश योजना, जो क़ुदरत ने हमारे जानने से बहुत पहले लिख दी थी।',
   'Some souls just understand each other upon meeting.': 'कुछ आत्माएँ मिलते ही एक-दूसरे को समझ जाती हैं।',
   destiny: 'नियति',
   'II · THE FIRST HELLO': 'II · पहली मुलाक़ात',
