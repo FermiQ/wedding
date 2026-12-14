@@ -57,6 +57,14 @@ test('translate returns English verbatim and Hindi localized string when availab
   assert.equal(translate('Our Story', 'hi'), 'हमारी कहानी');
   assert.equal(translate('Bhupesh & Seema', 'hi'), 'भूपेश & सीमा');
   assert.equal(
+    translate(WEDDING_CONFIG.groomFullName, 'hi'),
+    'आयुष्मान भुपेश नैण'
+  );
+  assert.equal(
+    translate(WEDDING_CONFIG.brideFullName, 'hi'),
+    'आयुष्मति सीमा खावा'
+  );
+  assert.equal(
     translate(WEDDING_CONFIG.brideParents, 'hi'),
     '(सुपुत्री श्रीमती रामप्यारी खावा एवं श्री भगवान राम खावा)'
   );
