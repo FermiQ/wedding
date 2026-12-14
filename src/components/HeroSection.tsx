@@ -82,8 +82,8 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
         </div>
 
         <div className="font-deva-royal text-[1rem] md:text-[1.15rem] text-[var(--burg-l)] tracking-[0.06em] leading-relaxed">
-          <div className="text-[32.4px]">॥ श्री गणेशाय नमः ॥</div>
-          <div className="text-[29.4px]">॥ श्री जम्भेश्वराय नमः ॥</div>
+          <div className="text-[29.4px]">॥ श्री गणेशाय नमः ॥</div>
+          <div className="text-[26.4px]">॥ श्री जम्भेश्वराय नमः ॥</div>
         </div>
 
         <h1
@@ -95,11 +95,11 @@ export function HeroSection({ lang, onScrollToWelcome }: HeroSectionProps) {
             decorative
             className="w-[1.05em] h-[1.05em] inline-block shrink-0 drop-shadow-[0_2px_4px_rgba(90,30,40,0.22)]"
           />
-          <span className="text-[49.94px]">{translate(WEDDING_CONFIG.groom, lang)}</span>
-          <span className="font-script-royal text-[0.82em] text-[var(--gold)] leading-none mx-0.5">
+          <span className="text-[45.94px]">{translate(WEDDING_CONFIG.groom, lang)}</span>
+          <span className="font-script-royal text-[47.6108px] text-[var(--gold)] leading-none mx-0.5">
             &amp;
           </span>
-          <span className="text-[49.94px]">{translate(WEDDING_CONFIG.bride, lang)}</span>
+          <span className="text-[45.94px]">{translate(WEDDING_CONFIG.bride, lang)}</span>
         </h1>
 
         <p className="mt-1.5 font-serif-royal italic text-[25.4px] text-[#3B2A1E] max-w-xl">
