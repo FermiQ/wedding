@@ -197,7 +197,7 @@ export const HI_TRANSLATIONS: Record<string, string> = {
   Seema: 'सीमा',
   'Bhupesh Nain': 'भूपेश नैण',
   'Seema Khawa': 'सीमा खावा',
-  'Ayushman Bhupesh Nain': 'आयुष्मान भुपेश नैण',
+  'Ayushman Bhupesh Nain': 'आयुष्मान भूपेश नैण',
   'Ayushmati Seema Khawa': 'आयुष्मति सीमा खावा',
   'OPENING THE GATES…': 'द्वार खुल रहे हैं…',
   'TAP THE SEAL TO ENTER': 'प्रवेश के लिए मुहर पर थपथपाहट करें',
